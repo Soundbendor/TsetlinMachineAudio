@@ -32,7 +32,7 @@ def main(params: dict, config_path=None):
     run = neptune.init_run(
         project="mccabepe/TMAudio",
         api_token="REDACTED",
-        custom_run_id=f"Tuning_run_{params["id"]}"
+        custom_run_id=f"Tuning_run_{params['id']}"
     ) 
 
     if config_path is not None:
