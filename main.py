@@ -33,7 +33,7 @@ def main(params: dict, config_path=None):
         project="mccabepe/TMAudio",
         api_token="REDACTED",
         custom_run_id=f"Tuning_run_{params['id']}",
-        #mode="debug"
+        mode="async"
     ) 
 
     if config_path is not None:
